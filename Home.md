@@ -4,3 +4,5 @@ ToxDetect is a real-time hate speech detection system designed to identify and f
 ToxDetect comprises a simple and interactive Gradio-based web interface, making it accessible and convenient for both technical and non-technical users. The pipeline involves text preprocessing, tokenization, scoring, and classification, yielding results within seconds. The tool aims to foster healthy and constructive communication by identifying harmful content promptly and efficiently.
 
 Key features of ToxDetect include real-time detection, high accuracy, a lightweight architecture, and a user-centric design. It can be integrated into large-scale applications and tailored to specialized requirements in the future, offering a scalable solution for combating online hate speech and promoting responsible digital interaction.
+
+
